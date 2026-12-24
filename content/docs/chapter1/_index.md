@@ -32,6 +32,11 @@ weight: 1
 }
 ```
 
+卸载配置：
+* %APPDATA%\Code
+* %USERPROFILE%\.vscode
+* %USERPROFILE%.vscode-shared
+
 ### 推荐根目录 & 环境变量
 
 1. D:\yxx\hugo

@@ -24,3 +24,29 @@ weight: 2
 * 运行包：`uv tool run maturin`
 * 安装包：`uv tool install maturin`
 * 卸载包：`uv tool uninstall maturin`
+
+## **vsc**配置
+
+安装插件：
+
+* Python
+* Pylance
+* Ruff
+
+```json
+{
+    // 设置：python
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "explicit",
+            "source.organizeImports": "explicit"
+        },
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "[markdown]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+}
+```

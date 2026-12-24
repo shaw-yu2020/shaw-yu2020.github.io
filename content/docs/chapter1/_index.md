@@ -23,12 +23,14 @@ weight: 1
     // 保存时自动格式化
     "editor.formatOnSave": true,
     "editor.formatOnType": true,
-    // 辅助线：
+    // 辅助线
     "editor.rulers": [
         80,
         100,
         120,
     ],
+    // 空格
+    "editor.renderWhitespace": "all",
 }
 ```
 

@@ -17,3 +17,10 @@ weight: 2
 * 清理缓存：`uv cache clean`
 * 清理缓存：`rm -r "$(uv python dir)"`
 * 清理缓存：`rm -r "$(uv tool dir)"`
+
+## **uv tool**部分命令
+
+* 打印包：`uv tool list`
+* 运行包：`uv tool run maturin`
+* 安装包：`uv tool install maturin`
+* 卸载包：`uv tool uninstall maturin`

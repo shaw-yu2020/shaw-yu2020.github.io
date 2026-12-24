@@ -7,21 +7,29 @@ weight: 1
 
 ### 推荐编辑器
 
-* Visual Studio Code ( **VS Code** )
+* Visual Studio Code
 
 历史版本下载地址：
 
-> <https://update.code.visualstudio.com/1.150.0/win32-x64/stable>
-> <https://update.code.visualstudio.com/1.150.0/win32-arm64/stable>
+> <https://update.code.visualstudio.com/1.114.0/win32-x64/stable>
+> <https://update.code.visualstudio.com/1.114.0/win32-arm64/stable>
 
-推荐使用**System Installer**，
-更省心。
-
-配置中添加内容，
-禁止自动更新。
+推荐设置：
 
 ```json
-"update.mode": "none",
+{
+    // 关闭自动更新
+    "update.mode": "none",
+    // 保存时自动格式化
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true,
+    // 辅助线：
+    "editor.rulers": [
+        80,
+        100,
+        120,
+    ],
+}
 ```
 
 ### 推荐根目录 & 环境变量

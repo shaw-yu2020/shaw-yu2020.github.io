@@ -18,19 +18,28 @@ weight: 1
 
 ```json
 {
-    // 关闭自动更新
+    // 禁止自动更新
     "update.mode": "none",
-    // 保存时自动格式化
+    // 禁止人工智能
+    "chat.disableAIFeatures": true,
+    // 设置：工作区
+    "workbench.startupEditor": "none",
+    "workbench.layoutControl.enabled": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.colorTheme": "Visual Studio Dark",
+    // 设置：编辑器
+    "editor.fontSize": 18, // 字体大小
+    "editor.wordWrap": "on", // 自动换行
+    "editor.wordWrapColumn": 100,
+    "editor.renderWhitespace": "all", // 显示空格
+    "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
     "editor.formatOnType": true,
-    // 辅助线
     "editor.rulers": [
         80,
         100,
         120,
-    ],
-    // 空格
-    "editor.renderWhitespace": "all",
+    ], // 辅助线
 }
 ```
 

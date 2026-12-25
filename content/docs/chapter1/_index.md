@@ -29,10 +29,11 @@ weight: 1
     "workbench.browser.openLocalhostLinks": false,
     "workbench.colorTheme": "Visual Studio Dark",
     // 设置：编辑器
-    "editor.fontSize": 18, // 字体大小
+    "editor.fontSize": 18, // 字体尺寸
     "editor.wordWrap": "on", // 自动换行
     "editor.wordWrapColumn": 100,
-    "editor.renderWhitespace": "all", // 显示空格
+    "editor.renderWhitespace": "all", // 空白字符
+    "editor.stickyScroll.enabled": false,
     "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
     "editor.formatOnType": true,

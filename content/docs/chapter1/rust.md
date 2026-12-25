@@ -3,8 +3,6 @@ title: rust配置
 weight: 3
 ---
 
-## **RUST**配置
-
 ## **VSC**配置
 
 安装插件：

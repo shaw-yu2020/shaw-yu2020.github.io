@@ -1,6 +1,6 @@
 ---
 title: hugo配置
-weight: 1
+weight: 10
 ---
 
 ## **Hugo**下载配置

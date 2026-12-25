@@ -3,7 +3,7 @@ title: tex配置
 weight: 4
 ---
 
-## **TeX**下载配置
+## **TEX**下载配置
 
 推荐使用**TinyTeX**
 

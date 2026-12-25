@@ -3,34 +3,46 @@ title: uv配置
 weight: 2
 ---
 
-## **uv**下载配置
+## **UV**下载配置
 
 > 官方仓库：<https://github.com/astral-sh/uv/releases>
 
+**优先**添加**系统**环境变量：
+
+* 缓存目录：`UV_CACHE_DIR` = `"D:\yxx\uv\cache"`
+* 工具目录：`UV_TOOL_DIR` = `"D:\yxx\uv\tool"`
+* **Python**目录：`UV_PYTHON_INSTALL_DIR` = `"D:\yxx\uv\python"`
+
 ## **uv**部分命令
 
-* 设置默认**Python**版本：`uv python default 3.14`
-* 设置项目**Python**版本：`uv python pin 3.14`
 * 初始化：`uv init` & `uv init <project>`
-* 添加依赖：`uv add <package>` & `uv add --dev ruff`
-* 移除依赖：`uv remove <package>` & `uv remove --dev ruff`
+* 添加依赖：`uv add <package>` & `uv add --dev <package>`
+* 移除依赖：`uv remove <package>` & `uv remove --dev <package>`
 * 清理缓存：`uv cache clean`
-* 清理缓存：`rm -r "$(uv python dir)"`
 * 清理缓存：`rm -r "$(uv tool dir)"`
+* 清理缓存：`rm -r "$(uv python dir)"`
 
 ## **uv tool**部分命令
 
-* 打印包：`uv tool list`
-* 运行包：`uv tool run maturin`
-* 安装包：`uv tool install maturin`
-* 卸载包：`uv tool uninstall maturin`
+* 工具目录：`uv tool dir`
+* 工具列表：`uv tool list`
+* 运行工具：`uv tool run <package>`
+* 安装工具：`uv tool install <package>`
+* 卸载工具：`uv tool uninstall <package>`
 
-## **vsc**配置
+## **uv python**部分命令
+
+* **Python**目录：`uv python dir`
+* **Python**列表：`uv python list`
+* 设置项目**Python**版本：`uv python pin 3.14`
+* 设置默认**Python**版本：`uv python default 3.14`
+
+## **VSC**配置
 
 安装插件：
 
 * Python
-* Pylance | ty
+* Pylance
 * Ruff
 
 ```json

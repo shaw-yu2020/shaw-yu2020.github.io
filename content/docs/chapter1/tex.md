@@ -1,6 +1,6 @@
 ---
 title: tex配置
-weight: 3
+weight: 4
 ---
 
 ## **TeX**下载配置

@@ -30,7 +30,7 @@ weight: 2
 安装插件：
 
 * Python
-* Pylance
+* Pylance | ty
 * Ruff
 
 ```json

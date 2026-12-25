@@ -26,6 +26,7 @@ weight: 1
     "workbench.startupEditor": "none",
     "workbench.layoutControl.enabled": false,
     "workbench.browser.showInTitleBar": false,
+    "workbench.browser.openLocalhostLinks": false,
     "workbench.colorTheme": "Visual Studio Dark",
     // 设置：编辑器
     "editor.fontSize": 18, // 字体大小

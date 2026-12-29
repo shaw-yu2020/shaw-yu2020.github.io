@@ -7,6 +7,8 @@ weight: 10
 
 > 官方仓库：<https://github.com/gohugoio/hugo/releases>
 
+> 推荐版本：`hugo_0.173.2_windows-amd64.zip`
+
 ## **Hugo**部分命令
 
 + `hugo server -D`

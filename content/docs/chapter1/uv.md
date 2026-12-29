@@ -7,6 +7,8 @@ weight: 2
 
 > 官方仓库：<https://github.com/astral-sh/uv/releases>
 
+> 推荐版本：`uv-x86_64-pc-windows-msvc.zip`
+
 **优先**添加**系统**环境变量：
 
 * 缓存目录：`UV_CACHE_DIR` = `"D:\yxx\uv\cache"`

@@ -14,7 +14,7 @@ git config --global user.email "yxx2027@163.com"
 
 密钥
 ```bash
-ssh-keygen -t rsa -C "yxx2027@163.com"
+ssh-keygen
 ```
 
 ## **VSC**配置

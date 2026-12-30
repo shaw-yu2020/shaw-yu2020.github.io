@@ -33,7 +33,5 @@ git checkout v0.15.0
 更新子模块
 
 ```bash
-git submodule init --recursive
-git submodule update --recursive
-git submodule status --recursive
+git submodule update --init --recursive --progress
 ```

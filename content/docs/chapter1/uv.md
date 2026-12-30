@@ -37,7 +37,7 @@ weight: 2
 * **Python**目录：`uv python dir`
 * **Python**列表：`uv python list`
 * 设置项目**Python**版本：`uv python pin 3.14`
-* 设置默认**Python**版本：`uv python default 3.14`
+* 设置默认**Python**版本：`uv python pin 3.14 --global`
 
 ## **VSC**配置
 

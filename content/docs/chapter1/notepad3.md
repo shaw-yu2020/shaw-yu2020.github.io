@@ -1,5 +1,5 @@
 ---
-title: notepad3安装配置
+title: notepad3配置
 weight: 13
 ---
 

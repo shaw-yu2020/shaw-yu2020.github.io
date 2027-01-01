@@ -44,15 +44,12 @@ weight: 2
 安装插件：
 
 * Python
-* Pylance
 * Ruff
+* ty
 
 ```json
 {
     // 设置：python
-    "python.terminal.activateEnvironment": true,
-    "python.terminal.activateEnvInCurrentTerminal": true,
-    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     "[python]": {
         "editor.formatOnSave": true,
         "editor.codeActionsOnSave": {

@@ -9,3 +9,5 @@ weight: 12
 
 * lit-linux-x64.tar.gz
 * lit-linux-arm64.tar.gz
+
+评价：一般。
